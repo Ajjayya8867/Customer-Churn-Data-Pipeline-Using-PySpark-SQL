@@ -1,0 +1,7 @@
+customer_id,name,city,plan,monthly_fee,signup_date
+C001,Ravi,Bangalore,Premium,999,2025-01-10
+C002,Anita,Davanagere,Basic,399,2025-03-15
+C003,John,Mysore,Premium,999,2025-05-20
+C004,Priya,Hubli,Standard,699,2025-07-05
+C005,Arun,Bangalore,Basic,399,2025-09-11
+C006,Meena,Mangalore,Premium,999,2025-10-01
